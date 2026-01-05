@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Note App</title>
+
+
+</head>
+
+<body>
+<div class="app">
+
+<aside>
+  <h1>NOTE APP</h1>
+  <div class="createNote">+</div>
+</aside>
+
+<main>
+      <input id="search-input" placeholder="🔍 Search">
+
+    <h1>NOTE</h1>
+<div class="top">
+    <input id="note-input" placeholder="Note title">  
+    <input id="note-content" placeholder="Note content">
+    <button class="btn_add">Add</button>
+  </div>
+
+  <div class="meeting">
+    <!-- TEMPLATE -->
+    <div class="meetingNote template">
+      <div>
+        <div class="note-title"></div>
+        <div class="note-content"></div>
+      </div>
+      <div class="actions">
+        <span class="time"></span>
+        <div class="btns">
+          <div class="btn_del">🗑️</div>
+          <div class="btn_Edit">✏️</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+</div>
+
+
+<script src="note.js"></script>
+</body>
+</html>
